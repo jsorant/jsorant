@@ -12,6 +12,10 @@ Retrouvez-moi sur [LinkedIn](https://www.linkedin.com/in/jeremy-sorant/) ou lors
 
 ### Mes BDs
 
+#### Concepts craft
+
+Des BD de vulgarisation, sans code, pour découvrir un concept du craft.
+
 | BD | Thème | Publiée |
 |---|---|---|
 | [Découvrez le Craft](BDs/discover/craft/FR/D%C3%A9couvrez%20le%20Craft.pdf) | Découvrir | Mars 2024 |
