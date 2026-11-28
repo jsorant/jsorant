@@ -24,6 +24,14 @@ Retrouvez-moi sur [LinkedIn](https://www.linkedin.com/in/jeremy-sorant/) ou lors
 - [BDD (Behavior-Driven Development)](BDs%2FPractices%2FP02%20-%20BDD%2FFR%2FP02%20-%20BDD.pdf)
 - [Katas](BDs%2FPractices%2FP03%20-%20Katas%2FFR%2FP03%20-%20Kata.pdf)
 
+#### Craft en pratique
+
+Des BD qui creusent une pratique, avec du code Avant / Après et ses compromis.
+
+| BD | Thème | Publiée |
+|---|---|---|
+| [Du code qui se lit tout seul](BDs/design/readable-code/FR/Du%20code%20qui%20se%20lit%20tout%20seul.pdf) | Concevoir | Novembre 2026 |
+
 ### Mes talks
 
 - Initiation à la cryptographie
