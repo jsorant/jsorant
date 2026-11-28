@@ -12,9 +12,12 @@ You can also find me on [LinkedIn](https://www.linkedin.com/in/jeremy-sorant/) o
 
 ### My Comic Books
 
-- [Discover the Craft](BDs%2F01%20-%20Craft%2FEN%2FDiscover%20the%20Craft.pdf)
-- [Focus on Craft practices](BDs%2F02%20-%20Craft%20practices%2FEN%2FFocus%20on%20Craft%20practices.pdf)
-- More to come...
+| Comic | Theme | Published |
+|---|---|---|
+| [Discover the Craft](BDs/discover/craft/EN/Discover%20the%20Craft.pdf) | Discover | April 2024 |
+| [Focus on Craft practices](BDs/discover/craft-practices/EN/Focus%20on%20Craft%20practices.pdf) | Discover | April 2024 |
+
+More to come...
 
 ### Talks
 
