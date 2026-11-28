@@ -20,6 +20,7 @@ Retrouvez-moi sur [LinkedIn](https://www.linkedin.com/in/jeremy-sorant/) ou lors
 | [TDD (Test Driven Development)](BDs/test/tdd/FR/Le%20Test%20Driven%20Development.pdf) | Tester | Avril 2024 |
 | [BDD (Behavior Driven Development)](BDs/test/bdd/FR/Le%20Behavior%20Driven%20Development.pdf) | Tester | Avril 2024 |
 | [Katas](BDs/improve/katas/FR/Les%20katas.pdf) | Progresser | Mai 2024 |
+| [Outside-in Diamond TDD](BDs/test/outside-in-diamond-tdd/FR/L%27Outside-in%20Diamond%20TDD.pdf) | Tester | Novembre 2026 |
 
 ### Mes talks
 
