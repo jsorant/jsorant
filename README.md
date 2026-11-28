@@ -12,17 +12,14 @@ Retrouvez-moi sur [LinkedIn](https://www.linkedin.com/in/jeremy-sorant/) ou lors
 
 ### Mes BDs
 
-#### Généralistes
-
-- [Decouvez le Craft](BDs%2F01%20-%20Craft%2FFR%2FDecouvez%20le%20Craft.pdf)
-- [Zoom sur les pratiques du Craft](BDs%2F02%20-%20Craft%20practices%2FFR%2FZoom%20sur%20les%20pratiques%20du%20Craft.pdf)
-- [Zoom sur les tests](BDs%2F03%20-%20Tests%2FFR%2FZoom%20sur%20les%20tests.pdf)
-
-#### Les pratiques orientées craft
-
-- [TDD (Test-Driven Development)](BDs%2FPractices%2FP01%20-%20TDD%2FFR%2FP01%20-%20TDD.pdf)
-- [BDD (Behavior-Driven Development)](BDs%2FPractices%2FP02%20-%20BDD%2FFR%2FP02%20-%20BDD.pdf)
-- [Katas](BDs%2FPractices%2FP03%20-%20Katas%2FFR%2FP03%20-%20Kata.pdf)
+| BD | Thème | Publiée |
+|---|---|---|
+| [Découvrez le Craft](BDs/discover/craft/FR/D%C3%A9couvrez%20le%20Craft.pdf) | Découvrir | Avril 2024 |
+| [Zoom sur les pratiques du Craft](BDs/discover/craft-practices/FR/Zoom%20sur%20les%20pratiques%20du%20Craft.pdf) | Découvrir | Avril 2024 |
+| [Zoom sur les tests](BDs/test/zoom-on-tests/FR/Zoom%20sur%20les%20tests.pdf) | Tester | Avril 2024 |
+| [TDD (Test-Driven Development)](BDs/test/tdd/FR/P01%20-%20TDD.pdf) | Tester | Avril 2024 |
+| [BDD (Behavior-Driven Development)](BDs/test/bdd/FR/P02%20-%20BDD.pdf) | Tester | Avril 2024 |
+| [Katas](BDs/improve/katas/FR/P03%20-%20Kata.pdf) | Progresser | Mai 2024 |
 
 ### Mes talks
 
