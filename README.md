@@ -8,9 +8,13 @@ Je suis Jérémy Sorant, ingénieur logiciel sénior chez [SHODO LYON](https://s
 
 Ce repository centralise mon travail de vulgarisation autour du Craft, de ses pratiques et de ses outils, ainsi que des ressources.
 
+**Mon site : [jsorant.github.io](https://jsorant.github.io/)**
+
 Retrouvez-moi sur [LinkedIn](https://www.linkedin.com/in/jeremy-sorant/) ou lors de rassemblements de la communauté Craft, à Lyon et parfois plus loin ;)
 
 ### Mes BDs
+
+À lire en ligne, planche par planche, sur [jsorant.github.io/comics](https://jsorant.github.io/comics/).
 
 #### Concepts craft
 
