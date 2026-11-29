@@ -8,9 +8,13 @@ Hi ! I am Jérémy Sorant, senior software engineer at [SHODO LYON](https://shod
 
 This repository consolidates my work on Craft, its practices, tools, and related resources.
 
+**My website (in French): [jsorant.github.io](https://jsorant.github.io/)**
+
 You can also find me on [LinkedIn](https://www.linkedin.com/in/jeremy-sorant/) or during gatherings of the Craft community, in Lyon, and occasionally even farther afield ;).
 
 ### My Comic Books
+
+Read them online, page by page: [Discover the Craft](https://jsorant.github.io/comics/discover/craft/en/) and [Focus on Craft practices](https://jsorant.github.io/comics/discover/craft-practices/en/).
 
 | Comic | Theme | Published |
 |---|---|---|
