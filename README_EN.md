@@ -17,4 +17,4 @@ Find me on [LinkedIn](https://www.linkedin.com/in/jeremy-sorant/).
 | [Discover the Craft](BDs/discover/craft/EN/Discover%20the%20Craft.pdf) | Discover | April 2024 |
 | [Focus on Craft practices](BDs/discover/craft-practices/EN/Focus%20on%20Craft%20practices.pdf) | Discover | April 2024 |
 
-Also: the [books](Readings/README_EN.md) and the [videos and podcasts](Videos/README_EN.md) that shaped me.
+Also: the [books, talks and podcasts](https://jsorant.github.io/ressources/) that helped me grow (page in French).

@@ -10,4 +10,4 @@ Je suis Jérémy Sorant, référent craft chez [Shodo Lyon](https://shodo.io/). 
 
 Retrouvez-moi sur [LinkedIn](https://www.linkedin.com/in/jeremy-sorant/).
 
-Et aussi : les [livres](Readings/README.md) et les [vidéos et podcasts](Videos/README.md) qui m'ont marqué.
+Et aussi : les [livres, conférences et podcasts](https://jsorant.github.io/ressources/) qui m'ont aidé à progresser.
