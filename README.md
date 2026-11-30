@@ -6,8 +6,6 @@
 
 Je suis Jérémy Sorant, référent craft chez [Shodo Lyon](https://shodo.io/). J'accompagne les organisations dans leur transition vers le craft, avec des formations, des talks et des ateliers. Je co-organise aussi les Software Crafters Lyon.
 
-**BD, talks, ateliers et katas : tout est sur mon site, [jsorant.github.io](https://jsorant.github.io/).**
+**Tout est sur mon site, [jsorant.github.io](https://jsorant.github.io/) : mes [BD](https://jsorant.github.io/comics/), mes [talks](https://jsorant.github.io/interventions/#talks), mes [ateliers](https://jsorant.github.io/interventions/#ateliers), mes [katas](https://jsorant.github.io/katas/), et les [livres et conférences](https://jsorant.github.io/ressources/) qui m'ont aidé à progresser.**
 
 Retrouvez-moi sur [LinkedIn](https://www.linkedin.com/in/jeremy-sorant/).
-
-Et aussi : les [livres, conférences et podcasts](https://jsorant.github.io/ressources/) qui m'ont aidé à progresser.
