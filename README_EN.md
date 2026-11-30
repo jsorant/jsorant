@@ -6,7 +6,7 @@
 
 Hi! I am Jérémy Sorant, craft lead at [Shodo Lyon](https://shodo.io/). I help organizations move to software craft, through training, talks and workshops. I also co-organize Software Crafters Lyon.
 
-**Comics, talks, workshops and katas: everything is on my website (in French), [jsorant.github.io](https://jsorant.github.io/).**
+**Everything is on my website (in French), [jsorant.github.io](https://jsorant.github.io/): my comics, talks, workshops and katas, and the [books and talks](https://jsorant.github.io/ressources/) that helped me grow.**
 
 Find me on [LinkedIn](https://www.linkedin.com/in/jeremy-sorant/).
 
@@ -16,5 +16,3 @@ Find me on [LinkedIn](https://www.linkedin.com/in/jeremy-sorant/).
 |---|---|---|
 | [Discover the Craft](BDs/discover/craft/EN/Discover%20the%20Craft.pdf) | Discover | April 2024 |
 | [Focus on Craft practices](BDs/discover/craft-practices/EN/Focus%20on%20Craft%20practices.pdf) | Discover | April 2024 |
-
-Also: the [books, talks and podcasts](https://jsorant.github.io/ressources/) that helped me grow (page in French).
